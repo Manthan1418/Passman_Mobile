@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">PassMan</string>
+    <string name="title_activity_main">PassMan</string>
+    <string name="package_name">io.passman.app</string>
+    <string name="custom_url_scheme">io.passman.app</string>
+</resources>
